@@ -1,0 +1,87 @@
+/* Modern Color Palette */
+:root {
+  --primary-color: #6366f1; /* Indigo 500 */
+  --primary-hover: #4f46e5; /* Indigo 600 */
+  --secondary-color: #14b8a6; /* Teal 500 */
+  --bg-color: #f8fafc; /* Slate 50 */
+  --text-color: #1e293b; /* Slate 800 */
+  --card-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+  --border-radius: 0.75rem;
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Enhancing Bootstrap Defaults */
+.card {
+  border: none;
+  border-radius: var(--border-radius);
+  box-shadow: var(--card-shadow);
+  transition: transform 0.2s ease-in-out;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+}
+
+.btn-primary {
+  background-color: var(--primary-color);
+  border-color: var(--primary-color);
+  border-radius: 0.5rem;
+  padding: 0.6rem 1.2rem;
+  font-weight: 500;
+}
+
+.btn-primary:hover {
+  background-color: var(--primary-hover);
+  border-color: var(--primary-hover);
+}
+
+.progress {
+  border-radius: 1rem;
+  height: 0.75rem;
+  background-color: #e2e8f0;
+}
+
+.progress-bar {
+  background-color: var(--secondary-color);
+  border-radius: 1rem;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: #0f172a; /* Slate 900 */
+  font-weight: 700;
+}
+
+/* Layout Utilities */
+.container {
+  max-width: 1000px;
+  padding-top: 2rem;
+  padding-bottom: 2rem;
+}
+
+/* Custom form styling */
+.form-control {
+  border-radius: 0.5rem;
+  padding: 0.75rem;
+  border: 1px solid #cbd5e1;
+}
+
+.form-control:focus {
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.2);
+}
+
+.navbar {
+    background-color: #fff !important;
+    box-shadow: 0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);
+}
+
+.navbar-brand {
+    font-weight: 800;
+    color: var(--primary-color) !important;
+}

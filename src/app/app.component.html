@@ -1,0 +1,30 @@
+<nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom sticky-top mb-4"
+  *ngIf="authService.isLoggedIn()">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center gap-2" routerLink="/">
+      <i class="bi bi-kanban-fill text-primary"></i>
+      <span>Task Manager</span>
+    </a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarContent">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-center">
+        <li class="nav-item">
+          <a class="nav-link" routerLinkActive="active" routerLink="/dashboard">Projects</a>
+        </li>
+        <li class="nav-item ms-lg-3">
+          <button class="btn btn-outline-danger btn-sm rounded-pill px-3" (click)="logout()">
+            Sign Out
+          </button>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<div class="container">
+  <router-outlet></router-outlet>
+</div>
